@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# secrets / local state — never commit these
+.claude-session-key
+*.local
+
+# macOS
+.DS_Store
